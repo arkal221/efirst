@@ -1,0 +1,109 @@
+/* AppLayout.css */
+
+/* === Couleurs générales === */
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Mode clair (par défaut) */
+body {
+  background-color: #f8f9fa;
+  color: #212529;
+}
+
+/* Mode sombre */
+body.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+body.dark-mode .bg-light {
+  background-color: #1f1f1f !important;
+}
+
+body.dark-mode .btn-primary {
+  background-color: #070707;
+  border-color: #c1121f;
+}
+
+.main {
+  /*flex: 1;  Prend tout l’espace restant */
+  min-height: 100vh; /* Prend toute la hauteur visible du viewport */
+  display: flex;
+  flex-direction: column;
+  
+  /* Couleur de fond semi-transparente */
+  background-color: rgba(255, 255, 255, 0.5); /* Noir à 50% de transparence */
+
+  /* Image de fond */
+  background-image: url('./assets/background-image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Mélange les deux (background et image) */
+  background-blend-mode: overlay; 
+}
+
+.main.dark-mode {
+  background: #2b2a2a;
+  color: #ffffff;
+/* Image de fond */
+  background-image: url('./assets/background-image.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Mélange les deux (background et image) */
+  background-blend-mode: overlay; 
+}
+/* === Offcanvas === */
+.offcanvas {
+  background-color: #ffffff;
+}
+
+.offcanvas-title {
+  color: #0e0f0f;
+  font-weight: bold;
+}
+
+/* === Header mobile === */
+.mobile-header {
+  background-color: #060607;
+  color: white;
+  padding: 0.75rem;
+  font-weight: 600;
+}
+
+.btn-primary {
+  background-color: #8d9094;
+  border-color: #c1121f;
+}
+
+.btn-primary:hover {
+  background-color: #c1121f;
+  border-color: #c1121f;
+}
+
+/* === Main Content === */
+.main-content {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.03);
+}
+
+.sidebar-offcanvas .offcanvas.offcanvas-start {
+  width: 280px !important; /* Forcer la largeur */
+  max-width: 100%;
+}
+
+body.dark-mode .sidebar-offcanvas .offcanvas.offcanvas-start {
+  background: linear-gradient(to bottom, #2b2b2b, #1a1a1a);
+}
+
+.sidebar-offcanvas .offcanvas-body {
+  padding: 0;
+}

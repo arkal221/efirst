@@ -1,0 +1,40 @@
+.step-indicator {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+  
+  .step {
+    display: flex;
+    align-items: center;
+  }
+  
+  .step-number {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background-color: #ccc;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+  }
+  
+  .step.active .step-number {
+    background-color: #007bff;
+  }
+  
+  .step-label {
+    margin-left: 10px;
+    font-weight: bold;
+  }
+  
+  .step-separator {
+    width: 50px;
+    height: 2px;
+    background-color: #ccc;
+    margin: 0 10px;
+  }
+  

@@ -1,0 +1,220 @@
+/* src/styles/BalanceCard.css */
+.balance-card {
+  background: linear-gradient(135deg, #d32f2f, #b71c1c);
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  animation: fadeInUp 0.6s ease both;
+}
+
+.balance-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('../assets/slanted-gradient.svg');
+  /* lignes, cercles, etc. */
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.balance-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.balance-card.glow {
+  box-shadow: 0 0 30px 10px rgba(255, 255, 255, 0.4);
+  transition: box-shadow 0.3s ease;
+  animation: glowEffect 0.6s ease-out;
+}
+
+.balance-card.dark-mode {
+  background: linear-gradient(135deg, #b71c1c, #7f0000);
+  box-shadow: 0 8px 20px rgba(255, 255, 255, 0.1);
+}
+
+.card-top-elements {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.bank-logo {
+  width: 40px;
+}
+.card-chip {
+  width: 35px;
+}
+
+/* Ajustements pour mobile */
+@media (max-width: 768px) {
+  .balance-card {
+    width: 100%;
+    /* Pleine largeur sur mobile */
+    margin-bottom: 15px;
+  }
+}
+
+/* Reste du fichier inchangé */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.user-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.full-name {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.account-type-badge {
+  background: rgba(255, 255, 255, 0.2);
+  /* Fond semi-transparent */
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card-body {
+  margin-bottom: 15px;
+}
+
+.balance-amount {
+  display: flex;
+  align-items: baseline;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  position: relative;
+  transition: filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease;
+}
+
+/* Effet flou pour masquer */
+.balance-amount.hidden {
+  filter: blur(6px);
+  opacity: 0.3;
+  transform: translateY(-6px);
+}
+
+.masked-balance {
+  font-size: 28px;
+  letter-spacing: 4px;
+}
+
+.eye-icon {
+  margin-left: 10px;
+  cursor: pointer;
+  font-size: 18px;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.eye-icon:hover {
+  opacity: 1;
+}
+
+.balance-amount i {
+  margin-right: 8px;
+  font-size: 20px;
+  opacity: 0.7;
+}
+
+.currency {
+  font-size: 16px;
+  margin-right: 5px;
+  opacity: 0.7;
+}
+
+.amount {
+  font-size: 28px;
+}
+
+.account-number {
+  font-size: 12px;
+  opacity: 0.6;
+  letter-spacing: 1px;
+}
+
+.card-footer {
+  text-align: right;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.5);
+  /* Icône légèrement atténuée */
+}
+
+.balance-card.dark-mode .card-footer {
+  color: rgba(255, 255, 255, 0.7);
+  /* Ajustement en mode sombre */
+}
+
+/* Animation pour un effet de survol subtil */
+.balance-card:hover .card-footer i {
+  transform: scale(1.2);
+  /* Agrandit l’icône au survol */
+  transition: transform 0.3s ease;
+}
+
+.account-number {
+  font-size: 12px;
+  opacity: 0.6;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.account-number .eye-icon {
+  cursor: pointer;
+  font-size: 14px;
+  opacity: 0.7;
+  transition: opacity 0.2s ease;
+}
+
+.account-number .eye-icon:hover {
+  opacity: 1;
+}
+
+.account-type-inline {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glowEffect {
+  0% {
+    box-shadow: 0 0 0px rgba(255, 255, 255, 0);
+  }
+  50% {
+    box-shadow: 0 0 30px 15px rgba(255, 255, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 0px rgba(255, 255, 255, 0);
+  }
+}

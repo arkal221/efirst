@@ -1,0 +1,120 @@
+/* src/styles/LoginBox.css */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(180deg, rgba(61, 61, 61, 0.5), rgba(193, 18, 31, 0.7)), 
+                url("../assets/background.jpg.png") no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+}
+
+.login-box {
+    width: 800px;
+    height: 40dvh;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.login-box h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #c1121f;
+}
+
+.login-box p {
+    font-size: 1rem;
+    margin-bottom: 20px;
+}
+
+.login-box form {
+    display: flex;
+    flex-direction: column;
+}
+
+.login-box input {
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+    background: #ffffff;
+    color: #333;
+    font-size: 1rem;
+}
+
+.login-box button {
+    padding: 12px;
+    background: #c1121f;
+    border: none;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.login-box button:hover {
+    background: #9b101c;
+}
+
+.error-message {
+    color: #c1121f; /* Rouge pour indiquer une erreur */
+    font-size: 0.9rem;
+    margin-top: 10px;
+  }
+
+  @media (max-width: 768px) {
+    .login-box {
+      width: 90%;
+      border-radius: 10px;
+      height: auto;
+      padding: 30px 20px;
+    }
+  
+    .login-box h2 {
+      font-size: 1.5rem;
+    }
+  
+    .login-box p {
+      font-size: 0.9rem;
+    }
+  
+    .login-box input,
+    .login-box button {
+      font-size: 0.95rem;
+      padding: 10px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .login-container {
+      padding: 10px;
+    }
+  
+    .login-box {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: none;
+      background: rgba(0, 0, 0, 0.7);
+    }
+  
+    .login-box h2 {
+      font-size: 1.2rem;
+    }
+  
+    .login-box p {
+      font-size: 0.8rem;
+    }
+  
+    .login-box input,
+    .login-box button {
+      font-size: 0.9rem;
+      padding: 10px;
+    }
+  }
+  

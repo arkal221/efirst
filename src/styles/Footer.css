@@ -1,0 +1,30 @@
+/* src/styles/Footer.css */
+.footer {
+  padding: 10px;
+  background: #ffffff;
+  text-align: right;
+  border-top: 1px solid #e0e0e0;
+  width: calc(100% - 250px);
+  position: absolute;
+  bottom: 0;
+  left: 250px;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.footer.dark-mode {
+  background: #2d2d2d;
+  border-top: 1px solid #4a4a4a;
+  color: #ffffff;
+}
+
+.footer-logo {
+  width: 100px;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    left: 0;
+    width: 100%;
+    padding: 10px;
+  }
+}

@@ -1,0 +1,108 @@
+/* src/styles/Header.css */
+.header {
+  margin-left: 0px;
+  padding: 20px;
+  background: transparent; /* Rendre le fond transparent */
+  border-bottom: 1px solid #e0e0e0; /* Garder la bordure si nécessaire */
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.header.dark-mode {
+  background: transparent; /* Transparent en mode sombre aussi */
+  border-bottom: 1px solid #4a4a4a; /* Ajuster la bordure en mode sombre */
+  color: #ffffff;
+}
+
+.header h1 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  color: #c1121f;
+}
+
+.header span {
+  font-size: 14px; /* Taille de police discrète */
+  color: rgba(14, 11, 11, 0.6); /* Texte noir avec 60% d'opacité */
+  font-style: italic; /* Ajoute une touche élégante et discrète */
+  letter-spacing: 0.5px; /* Espacement léger entre les lettres */
+  margin: 5px 0; /* Espacement autour du texte */
+  margin-top: 60px;
+}
+
+.header.dark-mode h1 {
+  color: #c1121f; /* Rouge ajusté pour contraste en mode sombre */
+}
+
+.header-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.header-actions button {
+  padding: 8px 15px;
+  border: none;
+  background: #ffffff;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 12px;
+  color: #c1121f;
+  border: 1px solid #c1121f;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.header-actions button:hover {
+  background: #c1121f;
+  color: white;
+}
+
+.show-balance {
+  background: #c1121f;
+  color: white;
+}
+
+.header-actions.dark-mode button {
+  background: rgba(61, 61, 61, 0.8); /* Fond semi-transparent en mode sombre */
+  color: #ffffff;
+  border: 1px solid #c1121f;
+}
+
+.header-actions.dark-mode button:hover {
+  background: #c1121f;
+  color: #ffffff;
+}
+
+/*Mobile*/
+@media (max-width: 600px) {
+  .header {
+    padding: 10px;
+  }
+
+  .header h1 {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .header span {
+    font-size: 12px;
+    margin-top: 20px;
+    text-align: center;
+    display: block;
+  }
+
+  .header-actions {
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .header-actions button {
+    font-size: 10px;
+    padding: 6px 10px;
+    flex: 1 1 auto; /* Pour s’adapter automatiquement */
+  }
+/*
+  .header-actions button {
+    width: 100%;
+    max-width: 100%;
+  }  
+  */
+}

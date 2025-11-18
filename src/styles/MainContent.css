@@ -1,0 +1,157 @@
+/* src/styles/MainContent.css */
+.content {
+  padding: 20px;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.content.dark-mode {
+  background: transparent;
+  color: #ffffff;
+}
+
+.content.shifted {
+  margin-left: 0px; /* Aligné avec la largeur de la sidebar */
+}
+
+.header.shifted {
+  margin-left: 0px; /* Ajuste au même décalage que le contenu */
+}
+
+.content h2 {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.content.dark-mode h2 {
+  color: #ffffff;
+}
+
+.balance-cards {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.balance-cards .balance-card {
+  width: 100%; /* Cartes en pleine largeur sur mobile */
+  max-width: 300px; /* Limite maximale sur desktop */
+}
+
+.balance-toggle-bar {
+  display: flex;
+  justify-content: center; /* 👈 Centré horizontalement */
+  align-items: center;
+  margin-bottom: 15px;
+  background: #f7f7f7;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.balance-toggle-btn {
+  background: none;
+  border: none;
+  color: #d32f2f;
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.balance-toggle-btn i {
+  font-size: 18px;
+}
+
+.balance-toggle-btn:hover {
+  opacity: 0.8;
+}
+
+.toggle-balance:hover {
+  opacity: 0.7;
+}
+
+.toggle-label {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0; /* Supprime la marge sur mobile */
+    padding: 10px; /* Ajuste le padding */
+  }
+
+  .balance-cards .balance-card {
+    width: 100%; /* Une carte par ligne sur mobile */
+  }
+}
+
+.forex-calculator {
+  margin-top: 15px;
+}
+
+.forex-calculator a {
+  color: #c1121f;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+.forex-calculator.dark-mode a {
+  color: #c1121f;
+}
+
+.forex-calculator i {
+  margin-left: 5px;
+}
+
+.header-with-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.eye-toggle-global {
+  cursor: pointer;
+  font-size: 20px;
+  opacity: 0.8;
+  transition: opacity 0.2s ease;
+}
+
+.eye-toggle-global:hover {
+  opacity: 1;
+}
+
+.eye-icon {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.eye-icon.animate {
+  animation: rotate-pulse 0.3s ease;
+}
+
+@keyframes rotate-pulse {
+  0% {
+    transform: rotate(0deg) scale(1);
+  }
+  50% {
+    transform: rotate(15deg) scale(1.2);
+  }
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

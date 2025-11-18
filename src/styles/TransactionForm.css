@@ -1,0 +1,276 @@
+/* Container du formulaire : occupe toute la hauteur disponible avec un background de type institutionnel */
+.transaction-form-container {
+    min-height: 80vh;
+    display: flex;
+    padding: 40px;
+    background-size: cover;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Boîte principale du formulaire, large et professionnelle */
+.transaction-form-box {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(12, 0, 0, 0.85);
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    color: #fff;
+}
+
+/* Titre du formulaire */
+.transaction-form-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: #c1121f;
+}
+
+/* Structure générale du formulaire */
+.transaction-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Groupe de champs */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+/* Styles des champs classiques */
+.form-control {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-control:focus {
+    outline: none;
+    border: 2px solid #c1121f;
+    box-shadow: 0 0 8px rgba(193, 18, 31, 0.5);
+}
+
+.input-error {
+  border: 2px solid #ff4d4f;
+  box-shadow: 0 0 8px rgba(255, 77, 79, 0.5);
+}
+
+/* Bouton de sélection (pour compte et bénéficiaire) */
+.btn-select {
+    width: 100%;
+    padding: 15px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #c1121f;
+    color: #c1121f;
+    background: #fff;
+    transition: background 0.3s, color 0.3s;
+}
+
+.btn-select:hover {
+    background: #c1121f;
+    color: #fff;
+}
+
+/* Bouton de validation du formulaire */
+.btn-confirm {
+    padding: 15px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    border: none;
+    background: #c1121f;
+    color: #fff;
+    font-weight: bold;
+    transition: background 0.3s;
+    margin-top: 10px;
+}
+
+.btn-confirm:hover {
+    background: #9b101c;
+}
+
+/* Boutons d'action (Valider et Annuler) */
+.form-actions {
+    display: flex;
+    justify-content: flex-end; /* Aligner à droite */
+    gap: 15px; /* Espacement entre les boutons */
+    margin-top: 20px;
+  }
+  
+  .btn-cancel {
+    background: transparent;
+    border: 1px solid #ccc;
+    color: #ccc;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  .btn-cancel:hover {
+    background: #ccc;
+    color: #333;
+  }
+  
+  .btn-confirm {
+    background: transparent;
+    border: 1px solid #ccc;
+    color: #ccc;
+    padding: 10px 15px;
+    font-size: 1.1rem;
+    transition: background 0.3s, color 0.3s;
+  }
+  
+  .btn-confirm:hover {
+    background: #ccc;
+    color: #333;
+  }
+  
+/* Styles globaux pour tous les modals */
+.modal {
+    display: flex;
+    align-items: center; /* Centrer verticalement */
+    justify-content: center; /* Centrer horizontalement */
+  }
+  
+  .modal-content {
+    background: rgba(61, 61, 61, 0.95); /* Fond légèrement transparent */
+    border: none; /* Supprime les bordures de base */
+    padding: 20px; /* Espacement interne */
+    border-radius: 8px; /* Coins arrondis pour correspondre au thème */
+  }
+  
+  .modal-header {
+    background: transparent; /* En-tête rouge (conforme au thème) */
+    color: #fff;
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 10px 15px;
+    border-bottom: none; /* Supprimer la bordure du bas */
+  }
+  
+  .modal-body {
+    padding: 20px;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  
+  .modal-footer {
+    display: flex;
+    justify-content: flex-end; /* Boutons alignés à droite */
+    gap: 10px; /* Espacement entre les boutons */
+    padding: 15px;
+  }
+  
+  /* Animation douce pour l'entrée des modals */
+  .modal.fade .modal-dialog {
+    transform: translateY(-50px); /* Part d'un léger décalage vers le haut */
+    transition: transform 0.3s ease, opacity 0.3s ease; /* Animation de translation et de transparence */
+  }
+  
+  .modal.show .modal-dialog {
+    transform: translateY(0); /* Arrive à sa position normale */
+    opacity: 1;
+  }
+  
+  /* Liste des éléments dans les modals */
+  .modal-list-item {
+    padding: 15px;
+    margin: 10px 0;
+    background: rgba(193, 18, 31, 0.8);
+    border-radius: 5px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s;
+  }
+  
+  .modal-list-item:hover {
+    background: rgba(155, 16, 28, 0.8);
+  }
+  
+/* Pour les tablettes (768px ou moins) */
+@media (max-width: 768px) {
+  .transaction-form-container {
+      padding: 20px;
+  }
+
+  .transaction-form-box {
+      width: 100%;
+      padding: 25px;
+  }
+
+  .transaction-form-title {
+      font-size: 2rem;
+  }
+
+  .form-control,
+  .btn-select,
+  .btn-confirm,
+  .btn-outline-confirm {
+      font-size: 1rem;
+      padding: 12px;
+  }
+
+  .modal-content {
+      width: 100%;
+      margin: 0 10px;
+  }
+}
+
+/* Pour les téléphones (480px ou moins) */
+@media (max-width: 480px) {
+  .transaction-form-box {
+      padding: 20px;
+  }
+
+  .transaction-form-title {
+      font-size: 1.5rem;
+  }
+
+  .form-actions {
+      flex-direction: column;
+      align-items: stretch;
+  }
+
+  .btn-cancel,
+  .btn-confirm,
+  .btn-outline-confirm {
+      width: 100%;
+      padding: 12px;
+      font-size: 1rem;
+  }
+
+  .modal-body {
+      padding: 15px;
+  }
+
+  .modal-footer {
+      flex-direction: column;
+      gap: 10px;
+      padding: 10px;
+  }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes glowEffect {
+  0% {
+    box-shadow: 0 0 0px rgba(255, 255, 255, 0);
+  }
+  50% {
+    box-shadow: 0 0 30px 15px rgba(255, 255, 255, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 0px rgba(255, 255, 255, 0);
+  }
+}
